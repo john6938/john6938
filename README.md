@@ -50,8 +50,6 @@ I'm a corpus-computational linguist, researcher, and educator.
 ## 🏆 GitHub Trophies
 ![Trophies](https://github-profile-trophy-liard-delta.vercel.app/?username=john6938&theme=darkhub)
 
-
-
 ---
 
 ## 🧩 Badges
