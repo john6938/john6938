@@ -1,9 +1,7 @@
 
 # 👋 Hello, I'm John
 
-I'm a corpus and computational linguist, computer science researcher, and educator at Aston University, UK.
-
-My research focuses on computational forensic linguistics, natural language processing, and technology-enhanced language learning. I develop computational methods, research software, and educational tools that bridge linguistics and computer science.
+I'm a corpus and computational linguist, computer science researcher, and educator at Aston University, UK. My research focuses on computational forensic linguistics, natural language processing, and technology-enhanced language learning. I develop computational methods, research software, and educational tools that bridge linguistics and computer science.
 ---
 
 ## 📈 Activity Graph
