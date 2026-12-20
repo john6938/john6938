@@ -1,7 +1,9 @@
 
 # 👋 Hello, I'm John
 
-I'm a corpus-computational linguist, researcher, and educator.  
+I'm a corpus and computational linguist, computer science researcher, and educator at Aston University, UK.
+
+My research focuses on computational forensic linguistics, natural language processing, and technology-enhanced language learning. I develop computational methods, research software, and educational tools that bridge linguistics and computer science.
 ---
 
 ## 📈 Activity Graph
@@ -10,7 +12,7 @@ I'm a corpus-computational linguist, researcher, and educator.
 ## 🛠️ Languages, Tools & Technologies
 
 ### 💻 Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
