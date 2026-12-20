@@ -5,7 +5,7 @@ I'm a corpus-computational linguist, researcher, and educator.
 ---
 
 ## 📈 Activity Graph
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=john6938&theme=github-dark)
+![Activity Graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=john6938&theme=github-dark)
 
 ## 🛠️ Languages, Tools & Technologies
 
